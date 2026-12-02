@@ -12,17 +12,7 @@ Burada genelde işimi kolaylaştırmak için yazdığım şeyleri paylaşıyorum
 
 Bir şeyin neden çalıştığını (ya da neden çalışmadığını 🙃) anlamadan rahat edemiyorum. Burada gördüğün işlerin çoğu da öyle başladı. Belki sana da bir yerde işe yarar.
 
-<br>
 
-<img align="right" width="230" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExeW13ZHpqeHIxZzg0YnlsbDNqZWF0dG1hcm1zOTlyM2JpOHRwaTNzbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/FspLvJQlQACXu/giphy.gif" />
-
-🔭 &nbsp;**Şu sıralar:** Sistem yönetimi, network altyapıları ve ISO 27001 / KVKK
-
-🌱 &nbsp;**Öğreniyorum:** CCNA, ileri seviye Windows Server ve network otomasyonu
-
-🎧 &nbsp;**İşten arta kalan:** Harmonic mixing ve DJ setleri
-
-⚡ &nbsp;**Küçük bir itiraf:** Bir şeyin içini açıp nasıl çalıştığını görmeden içim rahat etmez
 
 <br clear="right">
 
