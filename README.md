@@ -46,7 +46,8 @@ Burada genelde işimi kolaylaştırmak için yazdığım şeyleri paylaşıyorum
 ### 🤝 Teşekkürler
 
 - [@LuNiZz](https://github.com/LuNiZz): [siber-guvenlik-sss](https://github.com/LuNiZz/siber-guvenlik-sss) için
-- [@davidbombal](https://github.com/davidbombal): Network ve güvenlik konusundaki içerikleri için
+- [@davidbombal](https://github.com/davidbombal):
+- [@JeremysITLab](https://www.youtube.com/@JeremysITLab):
 
 <br>
 
