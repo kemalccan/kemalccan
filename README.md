@@ -10,7 +10,6 @@
 
 Burada genelde işimi kolaylaştırmak için yazdığım şeyleri paylaşıyorum: sistem ve network altyapısını biraz daha düzenli hale getiren scriptler, tekrar eden işleri kısaltan küçük uygulamalar ve kendi kendime araştırırken tuttuğum notlar.
 
-Bir şeyin neden çalıştığını (ya da neden çalışmadığını 🙃) anlamadan rahat edemiyorum. Burada gördüğün işlerin çoğu da öyle başladı. Belki sana da bir yerde işe yarar.
 
 
 
