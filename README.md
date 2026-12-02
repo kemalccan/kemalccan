@@ -14,6 +14,7 @@ Bir şeyin neden çalıştığını (ya da neden çalışmadığını 🙃) anla
 
 <br>
 
+<img align="right" width="230" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExeW13ZHpqeHIxZzg0YnlsbDNqZWF0dG1hcm1zOTlyM2JpOHRwaTNzbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/FspLvJQlQACXu/giphy.gif" />
 
 🔭 &nbsp;**Şu sıralar:** Sistem yönetimi, network altyapıları ve ISO 27001 / KVKK
 
@@ -68,7 +69,7 @@ Bir sorun varsa, fikir alışverişi yapmak istersen ya da sadece merhaba demek 
 
 <p align="left">
   <a href="https://kemalcank.com"><img src="https://img.shields.io/badge/kemalcank.com-f5f7fa?style=for-the-badge&logo=googlechrome&logoColor=7a8ca5" /></a>
-  <a href="https://github.com/kemalccan?tab=stars"><img src="https://img.shields.io/badge/Faydalı_Scriptler_⭐-f5f7fa?style=for-the-badge&logo=github&logoColor=7a8ca5" /></a>
+  <a href="https://github.com/kemalccan?tab=stars"><img src="https://img.shields.io/badge/Faydal%C4%B1_Scriptler-f5f7fa?style=for-the-badge&logo=github&logoColor=7a8ca5" /></a>
 </p>
 
 <div align="center">
