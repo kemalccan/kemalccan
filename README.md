@@ -14,11 +14,9 @@ Bir şeyin neden çalıştığını (ya da neden çalışmadığını 🙃) anla
 
 <br>
 
-<table>
-<tr>
-<td valign="top" width="62%">
+<img align="right" width="230" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExeW13ZHpqeHIxZzg0YnlsbDNqZWF0dG1hcm1zOTlyM2JpOHRwaTNzbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/FspLvJQlQACXu/giphy.gif" />
 
-🔭 &nbsp;**Şu sıralar:** Sistem yönetimi, network altyapıları ve ISO 27001 / KVKK uyumu üzerine çalışıyorum
+🔭 &nbsp;**Şu sıralar:** Sistem yönetimi, network altyapıları ve ISO 27001 / KVKK
 
 🌱 &nbsp;**Öğreniyorum:** CCNA, ileri seviye Windows Server ve network otomasyonu
 
@@ -26,14 +24,7 @@ Bir şeyin neden çalıştığını (ya da neden çalışmadığını 🙃) anla
 
 ⚡ &nbsp;**Küçük bir itiraf:** Bir şeyin içini açıp nasıl çalıştığını görmeden içim rahat etmez
 
-</td>
-<td valign="middle" width="38%" align="center">
-
-<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExeW13ZHpqeHIxZzg0YnlsbDNqZWF0dG1hcm1zOTlyM2JpOHRwaTNzbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/FspLvJQlQACXu/giphy.gif" width="80%" />
-
-</td>
-</tr>
-</table>
+<br clear="right">
 
 <br>
 
