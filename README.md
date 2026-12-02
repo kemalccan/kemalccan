@@ -50,15 +50,13 @@ Bir şeyin neden çalıştığını (ya da neden çalışmadığını 🙃) anla
 ### 📊 Biraz istatistik
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kemalccan&show_icons=true&count_private=true&hide_border=true&bg_color=00000000&title_color=7a8ca5&icon_color=9fb3c8&text_color=6b7280" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kemalccan&layout=compact&hide_border=true&bg_color=00000000&title_color=7a8ca5&text_color=6b7280" />
+  <img height="170" src="./profile-summary-card-output/nord_bright/3-stats.svg" />
+  <img height="170" src="./profile-summary-card-output/nord_bright/1-repos-per-language.svg" />
 </div>
 
 <br>
 
 ### 🤝 Teşekkürler
-
-Yolda öğrendiklerimin bir kısmını bu insanlara borçluyum:
 
 - [@LuNiZz](https://github.com/LuNiZz): [siber-guvenlik-sss](https://github.com/LuNiZz/siber-guvenlik-sss) için
 - [@davidbombal](https://github.com/davidbombal): Network ve güvenlik konusundaki içerikleri için
