@@ -14,10 +14,6 @@ Bir şeyin neden çalıştığını (ya da neden çalışmadığını 🙃) anla
 
 
 
-<br clear="right">
-
-<br>
-
 ### 🧰 Kullandığım araçlar
 
 <p align="left">
