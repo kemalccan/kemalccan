@@ -10,7 +10,10 @@
 
 Burada genelde işimi kolaylaştırmak için yazdığım şeyleri paylaşıyorum: sistem ve network altyapısını biraz daha düzenli hale getiren scriptler, tekrar eden işleri kısaltan küçük uygulamalar ve kendi kendime araştırırken tuttuğum notlar.
 
-
+- 🔭 I’m currently working on **System Administration, Network Infrastructures & ISO 27001 / KVKK** <br>
+- 🌱 I’m currently learning **CCNA, Advanced Windows Server & Network Automation**  <br>
+- 🎧 I’m exploring **Harmonic Mixing, DJ Sets** <br>
+- ⚡ Fun fact: **An inquisitive mind always looking for how things work under the hood.**
 
 
 ### 🧰 Kullandığım araçlar
