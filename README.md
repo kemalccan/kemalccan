@@ -50,8 +50,7 @@ Bir şeyin neden çalıştığını (ya da neden çalışmadığını 🙃) anla
 ### 📊 Biraz istatistik
 
 <div align="center">
-  <img height="170" src="./profile-summary-card-output/nord_bright/3-stats.svg" />
-  <img height="170" src="./profile-summary-card-output/nord_bright/1-repos-per-language.svg" />
+  <img src="https://streak-stats.demolab.com?user=kemalccan&locale=tr&hide_border=true&background=00000000&ring=9fb3c8&fire=9fb3c8&currStreakNum=7a8ca5&sideNums=7a8ca5&currStreakLabel=7a8ca5&sideLabels=6b7280&dates=9ca3af&stroke=e5e7eb" />
 </div>
 
 <br>
