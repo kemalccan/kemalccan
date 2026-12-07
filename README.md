@@ -1,6 +1,6 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:c3cfe2,100:f5f7fa&section=header" width="100%" />
 
-### Hi, I'am kemalcan 👋😎
+### Hi, I'm kemalcan 👋😎
 ---
 
 I use this space to share things I build to make my work easier: scripts that help organize system and network infrastructure, small tools that simplify repetitive tasks, and notes from my own research and learning journey. I also bookmark and star scripts, tools, and applications that I find useful, interesting, or worth sharing.
@@ -10,7 +10,7 @@ I use this space to share things I build to make my work easier: scripts that he
 - 🎧 I’m exploring **Harmonic Mixing, DJ Sets** <br>
 
 
-### 🧰 Kullandığım araçlar
+### 🧰 I use
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=linux,windows,powershell,bash,py,docker,git&theme=light" />
@@ -29,7 +29,7 @@ I use this space to share things I build to make my work easier: scripts that he
 
 <br>
 
-### 📊 İstatistik
+### 📊 Statistics
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=kemalccan&locale=tr&hide_border=true&background=00000000&ring=9fb3c8&fire=9fb3c8&currStreakNum=7a8ca5&sideNums=7a8ca5&currStreakLabel=7a8ca5&sideLabels=6b7280&dates=9ca3af&stroke=e5e7eb" />
@@ -37,7 +37,7 @@ I use this space to share things I build to make my work easier: scripts that he
 
 <br>
 
-### 🤝 Teşekkürler
+### 🤝 Thanks
 
 - [@LuNiZz](https://github.com/LuNiZz): [siber-guvenlik-sss](https://github.com/LuNiZz/siber-guvenlik-sss)
 - [@davidbombal](https://github.com/davidbombal)
@@ -45,9 +45,9 @@ I use this space to share things I build to make my work easier: scripts that he
 
 <br>
 
-### 📬 Bana ulaş
+### 📬 Contact me
 
-Bir sorun varsa, fikir alışverişi yapmak istersen ya da sadece merhaba demek istersen kapım açık.
+If you have a question, want to share an idea, or just want to say hello, feel free to contact me!
 
 <p align="left">
   <a href="https://kemalcank.com"><img src="https://img.shields.io/badge/kemalcank.com-f5f7fa?style=for-the-badge&logo=googlechrome&logoColor=7a8ca5" /></a>
