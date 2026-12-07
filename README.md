@@ -9,8 +9,6 @@ I share things I create to make my work easier. These include scripts for system
 - 🌱 I’m currently learning **CCNP, Advanced Windows Server & Network Automation**  <br>
 - 🎧 I’m exploring **Harmonic Mixing, DJ Sets** <br>
 
-> system-support-specialist-skills
-
 ### 🧰 I use
 
 <p align="left">
