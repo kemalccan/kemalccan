@@ -22,15 +22,19 @@ I share things I build to make my work easier: scripts for system and network ta
 **Programming & Automation**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,nodejs,npm,js,html,css,php,mysql&theme=light" />
+  <img src="https://skillicons.dev/icons?i=python,nodejs,npm,js,html,css,php,mysql&theme=light" height="32" />
 </p>
 
 **Network & Security**
 
 <p align="left">
   <img src="https://img.shields.io/badge/Cisco-CCNA-e8f3f1?style=flat-square&logo=cisco&logoColor=4a8f86" />
+  <img src="https://img.shields.io/badge/Fortinet-FortiGate-e8f3f1?style=flat-square&logo=fortinet&logoColor=4a8f86" />
   <img src="https://img.shields.io/badge/pfSense-Firewall-e8eef6?style=flat-square&logo=pfsense&logoColor=5b7aa6" />
   <img src="https://img.shields.io/badge/OpenWrt-Network-e8eef6?style=flat-square&logo=openwrt&logoColor=5b7aa6" />
+  <img src="https://img.shields.io/badge/OpenVPN-VPN-e8eef6?style=flat-square&logo=openvpn&logoColor=5b7aa6" />
+  <img src="https://img.shields.io/badge/Wireshark-Analysis-e8eef6?style=flat-square&logo=wireshark&logoColor=5b7aa6" />
+  <img src="https://img.shields.io/badge/Kali_Linux-Pentest-f3eef7?style=flat-square&logo=kalilinux&logoColor=8a6fa8" />
   <img src="https://img.shields.io/badge/ISO_27001-Security-f3eef7?style=flat-square&logo=letsencrypt&logoColor=8a6fa8" />
 </p>
 
