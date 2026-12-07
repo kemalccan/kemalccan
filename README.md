@@ -44,6 +44,7 @@ I share things I create to make my work easier. These include scripts for system
 ---
 
 ### 📊 GitHub Activity
+
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=kemalccan&hide_border=true&background=00000000&ring=9fb3c8&fire=9fb3c8&currStreakNum=7a8ca5&sideNums=7a8ca5&currStreakLabel=7a8ca5&sideLabels=6b7280&dates=9ca3af&stroke=e5e7eb" alt="GitHub contribution streak" />
 </div>
