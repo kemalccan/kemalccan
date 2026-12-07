@@ -3,8 +3,7 @@
 <div align="center">
 
 ### Merhaba, ben Kemalcan 👋
-
-
+---
 
 </div>
 
@@ -35,7 +34,7 @@ Burada genelde işimi kolaylaştırmak için yazdığım şeyleri paylaşıyorum
 
 <br>
 
-### 📊 Biraz istatistik
+### 📊 İstatistik
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=kemalccan&locale=tr&hide_border=true&background=00000000&ring=9fb3c8&fire=9fb3c8&currStreakNum=7a8ca5&sideNums=7a8ca5&currStreakLabel=7a8ca5&sideLabels=6b7280&dates=9ca3af&stroke=e5e7eb" />
