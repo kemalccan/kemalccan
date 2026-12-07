@@ -9,6 +9,7 @@ I share things I create to make my work easier. These include scripts for system
 - 🌱 I’m currently learning **CCNP, Advanced Windows Server & Network Automation**  <br>
 - 🎧 I’m exploring **Harmonic Mixing, DJ Sets** <br>
 
+> system-support-specialist-skills
 
 ### 🧰 I use
 
@@ -56,7 +57,7 @@ If you have a question, want to share an idea, or just want to say hello, feel f
 
 <div align="center">
   <br>
-  <sub>Uğradığın için teşekkürler, iyi kodlamalar 🌿</sub>
+  <sub>Thanks for stopping by, and happy coding! 🌿</sub>
   <br><br>
   <img src="https://komarev.com/ghpvc/?username=kemalccan&style=flat-square&color=9fb3c8&label=ziyaret" />
 </div>
