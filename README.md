@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:c3cfe2,100:f5f7fa&section=header" width="100%" alt="Profile header" />
 
 ### Hi, I'm Kemalcan 👋😎
-> *"If you can't explain it briefly, you don't really know it."*
+
 ---
 
 I share things I build to make my work easier: scripts for system and network tasks, small tools that save time, and notes from what I learn and research. I also star scripts, tools and apps that I find useful.
@@ -70,5 +70,7 @@ If you have a question, want to share an idea, or just want to say hello, feel f
   <br><br>
   <img src="https://komarev.com/ghpvc/?username=kemalccan&style=flat-square&color=9fb3c8&label=profile%20views" alt="Profile views" />
 </div>
-
+---
+> *"If you can't explain it briefly, you don't really know it."*
+---
 <img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:f5f7fa,100:c3cfe2&section=footer" width="100%" alt="Profile footer" />
