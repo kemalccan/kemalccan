@@ -7,8 +7,8 @@
 I share things I build to make my work easier: scripts for system and network tasks, small tools that save time, and notes from what I learn and research. I also star scripts, tools and apps that I find useful.
 
 - 🔭 Currently working on **System Administration & Network Infrastructure**
-- 🌱 Currently learning **CCNP, Advanced Windows Server & Network Automation**
-- 🏅 Certified in **Cisco CCNA, KVKK Compliance, ISO/IEC 27001:2022**
+- 🌱 Currently learning **CCNP & Network Automation**
+- 🏅 Certified in **Cisco CCNA, KVKK, ISO/IEC 27001:2022**
 - 🎧 Exploring **Harmonic Mixing & DJ Sets**
 
 ---
