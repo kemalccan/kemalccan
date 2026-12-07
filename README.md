@@ -63,8 +63,12 @@ I share things I create to make my work easier. These include scripts for system
 If you have a question, want to share an idea, or just want to say hello, feel free to contact me!
 
 <p align="left">
-  <a href="https://kemalcank.com"><img src="https://img.shields.io/badge/kemalcank.com-f5f7fa?style=for-the-badge&logo=googlechrome&logoColor=7a8ca5" /></a>
-  <a href="https://github.com/kemalccan?tab=stars"><img src="https://img.shields.io/badge/Faydal%C4%B1_Scriptler-f5f7fa?style=for-the-badge&logo=github&logoColor=7a8ca5" /></a>
+  <a href="https://kemalcank.com">
+    <img src="https://img.shields.io/badge/kemalcank.com-f5f7fa?style=for-the-badge&logo=googlechrome&logoColor=7a8ca5" alt="Personal website" />
+  </a>
+  <a href="https://github.com/kemalccan?tab=stars">
+    <img src="https://img.shields.io/badge/Useful_Scripts-f5f7fa?style=for-the-badge&logo=github&logoColor=7a8ca5" alt="Useful scripts" />
+  </a>
 </p>
 
 <div align="center">
