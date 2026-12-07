@@ -1,6 +1,8 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:c3cfe2,100:f5f7fa&section=header" width="100%" alt="Profile header" />
 
-### Hi, I'm Kemalcan 👋
+### Hi, I'm Kemalcan 👋😎
+
+---
 
 I share things I build to make my work easier: scripts for system and network tasks, small tools that save time, and notes from what I learn and research. I also star scripts, tools and apps that I find useful.
 
@@ -42,7 +44,6 @@ I share things I build to make my work easier: scripts for system and network ta
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=kemalccan&hide_border=true&background=00000000&ring=9fb3c8&fire=9fb3c8&currStreakNum=7a8ca5&sideNums=7a8ca5&currStreakLabel=7a8ca5&sideLabels=6b7280&dates=9ca3af&stroke=e5e7eb" alt="GitHub contribution streak" />
-  <br>
 </div>
 
 ### 🤝 Inspiration & Learning
@@ -50,6 +51,7 @@ I share things I build to make my work easier: scripts for system and network ta
 - [@LuNiZz](https://github.com/LuNiZz): [siber-guvenlik-sss](https://github.com/LuNiZz/siber-guvenlik-sss)
 - [@davidbombal](https://github.com/davidbombal)
 - [@JeremysITLab](https://www.youtube.com/@JeremysITLab)
+- [@NetworkChuck](https://www.youtube.com/@NetworkChuck)
 
 ---
 
