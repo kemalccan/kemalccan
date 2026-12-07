@@ -9,7 +9,9 @@ I share things I create to make my work easier. These include scripts for system
 ---
 <details>
   <summary><b>🧰 Technologies & Tools</b></summary>
+  
   <br>
+  
   **Systems & Infrastructure**
   
   <p align="left">
@@ -49,7 +51,9 @@ I share things I create to make my work easier. These include scripts for system
 - [@JeremysITLab](https://www.youtube.com/@JeremysITLab)
 
 <br>
+
 ---
+
 ### 📬 Contact Me
 
 If you have a question, want to share an idea, or just want to say hello, feel free to contact me!
