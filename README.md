@@ -1,14 +1,13 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:c3cfe2,100:f5f7fa&section=header" width="100%" />
 
-### Merhaba, ben Kemalcan 👋😎
+### Hi, I'am kemalcan 👋😎
 ---
 
-Burada genelde işimi kolaylaştırmak için yazdığım şeyleri paylaşıyorum: sistem ve network altyapısını biraz daha düzenli hale getiren scriptler, tekrar eden işleri kısaltan küçük uygulamalar ve kendi kendime araştırırken tuttuğum notlar.
+I use this space to share things I build to make my work easier: scripts that help organize system and network infrastructure, small tools that simplify repetitive tasks, and notes from my own research and learning journey. I also bookmark and star scripts, tools, and applications that I find useful, interesting, or worth sharing.
 
 - 🔭 I’m currently working on **System Administration, Network Infrastructures & ISO 27001 / KVKK** <br>
-- 🌱 I’m currently learning **CCNA, Advanced Windows Server & Network Automation**  <br>
+- 🌱 I’m currently learning **CCNP, Advanced Windows Server & Network Automation**  <br>
 - 🎧 I’m exploring **Harmonic Mixing, DJ Sets** <br>
-- ⚡ Fun fact: **An inquisitive mind always looking for how things work under the hood.**
 
 
 ### 🧰 Kullandığım araçlar
