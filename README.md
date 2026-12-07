@@ -10,25 +10,36 @@ I share things I create to make my work easier. These include scripts for system
 - 🏅 Certified **Cisco CCNA, KVKK, ISO/IEC 27001:2022** <br>
 - 🎧 I’m exploring **Harmonic Mixing, DJ Sets** <br>
 
+---
 
-### 🧰 I use
+### 🧰 Technologies & Tools
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,windows,powershell,bash,py,docker,git&theme=light" />
-</p>
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,php,mysql,wordpress,ps&theme=light" />
-</p>
+**Systems & Infrastructure**
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Windows_Server-e8eef6?style=flat-square&logo=windows&logoColor=5b7aa6" />
-  <img src="https://img.shields.io/badge/Active_Directory-e8eef6?style=flat-square&logo=microsoft&logoColor=5b7aa6" />
-  <img src="https://img.shields.io/badge/Cisco_/_CCNA-e8f3f1?style=flat-square&logo=cisco&logoColor=4a8f86" />
-  <img src="https://img.shields.io/badge/ISO_27001-f3eef7?style=flat-square&logo=letsencrypt&logoColor=8a6fa8" />
-  <img src="https://img.shields.io/badge/KVKK-f3eef7?style=flat-square&logo=gitbook&logoColor=8a6fa8" />
+  <img src="https://skillicons.dev/icons?i=linux,windows,powershell,bash,docker,git&theme=light" alt="Systems and infrastructure tools" />
 </p>
 
-<br>
+**Programming & Web**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,html,css,js,bootstrap,php,mysql,wordpress&theme=light" alt="Programming and web technologies" />
+</p>
+
+**Platforms & Areas of Interest**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Windows_Server-e8eef6?style=flat-square&logo=windows&logoColor=5b7aa6" alt="Windows Server" />
+  <img src="https://img.shields.io/badge/Active_Directory-e8eef6?style=flat-square&logo=microsoft&logoColor=5b7aa6" alt="Active Directory" />
+  <img src="https://img.shields.io/badge/Cisco_Networking-e8f3f1?style=flat-square&logo=cisco&logoColor=4a8f86" alt="Cisco Networking" />
+  <img src="https://img.shields.io/badge/pfSense-e8eef6?style=flat-square&logo=pfsense&logoColor=5b7aa6" alt="pfSense" />
+  <img src="https://img.shields.io/badge/VMware-e8eef6?style=flat-square&logo=vmware&logoColor=5b7aa6" alt="VMware" />
+  <img src="https://img.shields.io/badge/Proxmox-e8eef6?style=flat-square&logo=proxmox&logoColor=5b7aa6" alt="Proxmox" />
+  <img src="https://img.shields.io/badge/ISO_27001-f3eef7?style=flat-square&logo=letsencrypt&logoColor=8a6fa8" alt="ISO 27001" />
+  <img src="https://img.shields.io/badge/KVKK-f3eef7?style=flat-square&logo=gitbook&logoColor=8a6fa8" alt="KVKK" />
+</p>
+
+---
 
 ### 📊 Statistics
 
