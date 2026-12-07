@@ -1,12 +1,18 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:c3cfe2,100:f5f7fa&section=header" width="100%" alt="Profile header" />
+
 ### Hi, I'm kemalcan 👋😎
+
 ---
+
 I share things I create to make my work easier. These include scripts for system and network tasks, small tools that save time, and notes from what I learn and research. I also give stars to scripts, tools, and apps that I find useful and interesting.
+
 - 🔭 I’m currently working on **System Administration, Network Infrastructures** <br>
 - 🌱 I’m currently learning **CCNP, Advanced Windows Server & Network Automation**  <br>
 - 🏅 Certified **Cisco CCNA, KVKK, ISO/IEC 27001:2022** <br>
 - 🎧 I’m exploring **Harmonic Mixing, DJ Sets** <br>
+
 ---
+
 <details>
   <summary><b>🧰 Technologies & Tools</b></summary>
   
@@ -65,7 +71,7 @@ If you have a question, want to share an idea, or just want to say hello, feel f
   <br>
   <sub>Thanks for stopping by, and happy coding! 🌿</sub>
   <br><br>
-  <img src="https://komarev.com/ghpvc/?username=kemalccan&style=flat-square&color=9fb3c8&label=ziyaret" />
+  <img src="https://komarev.com/ghpvc/?username=kemalccan&style=flat-square&color=9fb3c8&label=profile%20views" alt="Profile views" />
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:f5f7fa,100:c3cfe2&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:f5f7fa,100:c3cfe2&section=footer" width="100%" alt="Profile footer" />
