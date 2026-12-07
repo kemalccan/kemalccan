@@ -50,8 +50,6 @@ I share things I create to make my work easier. These include scripts for system
 - [@davidbombal](https://github.com/davidbombal)
 - [@JeremysITLab](https://www.youtube.com/@JeremysITLab)
 
-<br>
-
 ---
 
 ### 📬 Contact Me
