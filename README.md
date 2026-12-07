@@ -1,55 +1,47 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:c3cfe2,100:f5f7fa&section=header" width="100%" alt="Profile header" />
 
-### Hi, I'm kemalcan 👋😎
+### Hi, I'm Kemalcan 👋
+
+I share things I build to make my work easier: scripts for system and network tasks, small tools that save time, and notes from what I learn and research. I also star scripts, tools and apps that I find useful.
+
+- 🔭 Currently working on **System Administration & Network Infrastructure**
+- 🌱 Currently learning **CCNP, Advanced Windows Server & Network Automation**
+- 🏅 Certified in **Cisco CCNA, KVKK Compliance, ISO/IEC 27001:2022**
+- 🎧 Exploring **Harmonic Mixing & DJ Sets**
 
 ---
 
-I share things I create to make my work easier. These include scripts for system and network tasks, small tools that save time, and notes from what I learn and research. I also give stars to scripts, tools, and apps that I find useful and interesting.
+### 🧰 Technologies & Tools
 
-- 🔭 I’m currently working on **System Administration, Network Infrastructures** <br>
-- 🌱 I’m currently learning **CCNP, Advanced Windows Server & Network Automation**  <br>
-- 🏅 Certified **Cisco CCNA, KVKK, ISO/IEC 27001:2022** <br>
-- 🎧 I’m exploring **Harmonic Mixing, DJ Sets** <br>
+**Systems & Infrastructure**
 
----
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,windows,powershell,bash,docker,git&theme=light" />
+</p>
 
-<details>
-  <summary><b>🧰 Technologies & Tools</b></summary>
-  
-  <br>
-  
-  **Systems & Infrastructure**
-  
-  <p align="left">
-    <img src="https://skillicons.dev/icons?i=linux,windows,powershell,bash,docker,git&theme=light" />
-  </p>
-
-  **Programming & Automation**
+**Programming & Automation**
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,nodejs,npm,js,html,css,php,mysql&theme=light" />
 </p>
 
-  **Network & Security**
+**Network & Security**
 
-  <p align="left">
-    <img src="https://img.shields.io/badge/Cisco-CCNA-e8f3f1?style=flat-square&logo=cisco&logoColor=4a8f86" />
-    <img src="https://img.shields.io/badge/pfSense-Firewall-e8eef6?style=flat-square" />
-    <img src="https://img.shields.io/badge/OpenWrt-Network-e8eef6?style=flat-square" />
-    <img src="https://img.shields.io/badge/ISO_27001-Security-f3eef7?style=flat-square" />
-  </p>
-
-</details>
-
----
+<p align="left">
+  <img src="https://img.shields.io/badge/Cisco-CCNA-e8f3f1?style=flat-square&logo=cisco&logoColor=4a8f86" />
+  <img src="https://img.shields.io/badge/pfSense-Firewall-e8eef6?style=flat-square&logo=pfsense&logoColor=5b7aa6" />
+  <img src="https://img.shields.io/badge/OpenWrt-Network-e8eef6?style=flat-square&logo=openwrt&logoColor=5b7aa6" />
+  <img src="https://img.shields.io/badge/ISO_27001-Security-f3eef7?style=flat-square&logo=letsencrypt&logoColor=8a6fa8" />
+</p>
 
 ### 📊 GitHub Activity
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=kemalccan&hide_border=true&background=00000000&ring=9fb3c8&fire=9fb3c8&currStreakNum=7a8ca5&sideNums=7a8ca5&currStreakLabel=7a8ca5&sideLabels=6b7280&dates=9ca3af&stroke=e5e7eb" alt="GitHub contribution streak" />
+  <br>
+  <img src="./profile-summary-card-output/default/1-repos-per-language.svg" width="49%" alt="Repos per language" />
+  <img src="./profile-summary-card-output/default/3-stats.svg" width="49%" alt="GitHub stats" />
 </div>
-
----
 
 ### 🤝 Inspiration & Learning
 
@@ -61,15 +53,11 @@ I share things I create to make my work easier. These include scripts for system
 
 ### 📬 Contact Me
 
-If you have a question, want to share an idea, or just want to say hello, feel free to contact me!
+If you have a question, want to share an idea, or just want to say hello, feel free to reach out!
 
 <p align="left">
-  <a href="https://kemalcank.com">
-    <img src="https://img.shields.io/badge/kemalcank.com-f5f7fa?style=for-the-badge&logo=googlechrome&logoColor=7a8ca5" alt="Personal website" />
-  </a>
-  <a href="https://github.com/kemalccan?tab=stars">
-    <img src="https://img.shields.io/badge/Useful_Scripts-f5f7fa?style=for-the-badge&logo=github&logoColor=7a8ca5" alt="Useful scripts" />
-  </a>
+  <a href="https://kemalcank.com"><img src="https://img.shields.io/badge/kemalcank.com-f5f7fa?style=for-the-badge&logo=googlechrome&logoColor=7a8ca5" alt="Personal website" /></a>
+  <a href="https://github.com/kemalccan?tab=stars"><img src="https://img.shields.io/badge/Useful_Scripts-f5f7fa?style=for-the-badge&logo=github&logoColor=7a8ca5" alt="Useful scripts" /></a>
 </p>
 
 <div align="center">
