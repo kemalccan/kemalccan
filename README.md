@@ -7,7 +7,9 @@ I share things I create to make my work easier. These include scripts for system
 
 - 🔭 I’m currently working on **System Administration, Network Infrastructures & ISO 27001 / KVKK** <br>
 - 🌱 I’m currently learning **CCNP, Advanced Windows Server & Network Automation**  <br>
+- 🏅 Certified **Cisco CCNA, KVKK, ISO/IEC 27001:2022** <br>
 - 🎧 I’m exploring **Harmonic Mixing, DJ Sets** <br>
+
 
 ### 🧰 I use
 
@@ -36,7 +38,7 @@ I share things I create to make my work easier. These include scripts for system
 
 <br>
 
-### 🤝 Thanks
+### 🤝 Inspiration & Learning
 
 - [@LuNiZz](https://github.com/LuNiZz): [siber-guvenlik-sss](https://github.com/LuNiZz/siber-guvenlik-sss)
 - [@davidbombal](https://github.com/davidbombal)
