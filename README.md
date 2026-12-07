@@ -16,7 +16,7 @@ I share things I build to make my work easier: scripts for system and network ta
 **Systems & Infrastructure**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,windows,powershell,bash,docker,git&theme=light" />
+  <img src="https://skillicons.dev/icons?i=linux,debian,windows,powershell,bash,docker,cloudflare,git,vscode&theme=light" height="32" />
 </p>
 
 **Programming & Automation**
