@@ -71,4 +71,6 @@ If you have a question, want to share an idea, or just want to say hello, feel f
   <img src="https://komarev.com/ghpvc/?username=kemalccan&style=flat-square&color=9fb3c8&label=profile%20views" alt="Profile views" />
 </div>
 
+> *"If you can't explain it simply, you don't understand it well enough."*
+
 <img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:f5f7fa,100:c3cfe2&section=footer" width="100%" alt="Profile footer" />
