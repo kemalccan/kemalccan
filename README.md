@@ -3,7 +3,7 @@
 ### Hi, I'm kemalcan 👋😎
 ---
 
-I use this space to share things I build to make my work easier: scripts that help organize system and network infrastructure, small tools that simplify repetitive tasks, and notes from my own research and learning journey. I also bookmark and star scripts, tools, and applications that I find useful, interesting, or worth sharing.
+I share things I create to make my work easier. These include scripts for system and network tasks, small tools that save time, and notes from what I learn and research. I also give stars to scripts, tools, and apps that I find useful and interesting.
 
 - 🔭 I’m currently working on **System Administration, Network Infrastructures & ISO 27001 / KVKK** <br>
 - 🌱 I’m currently learning **CCNP, Advanced Windows Server & Network Automation**  <br>
