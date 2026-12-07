@@ -4,7 +4,7 @@
 
 ### Merhaba, ben Kemalcan 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=17&duration=3500&pause=1200&color=7A8CA5&center=true&vCenter=true&width=520&lines=Sistem+%26+network+alt+yap%C4%B1lar%C4%B1yla+u%C4%9Fra%C5%9F%C4%B1yorum;%C4%B0%C5%9Fleri+kolayla%C5%9Ft%C4%B1ran+scriptler+yaz%C4%B1yorum;Kaputun+alt%C4%B1nda+ne+oldu%C4%9Funu+merak+ediyorum+%F0%9F%94%8D" alt="Typing SVG" />
+
 
 </div>
 
