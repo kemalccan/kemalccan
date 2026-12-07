@@ -44,10 +44,6 @@ I share things I create to make my work easier. These include scripts for system
 
 ### 📊 GitHub Activity
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kemalccan&show_icons=true&hide_border=true&bg_color=00000000&title_color=7a8ca5&icon_color=9fb3c8&text_color=6b7280" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kemalccan&layout=compact&hide_border=true&bg_color=00000000&title_color=7a8ca5&text_color=6b7280" height="165" alt="Most used languages" />
-  <br />
   <img src="https://streak-stats.demolab.com?user=kemalccan&hide_border=true&background=00000000&ring=9fb3c8&fire=9fb3c8&currStreakNum=7a8ca5&sideNums=7a8ca5&currStreakLabel=7a8ca5&sideLabels=6b7280&dates=9ca3af&stroke=e5e7eb" alt="GitHub contribution streak" />
 </div>
 
