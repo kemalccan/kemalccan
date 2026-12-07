@@ -1,11 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:c3cfe2,100:f5f7fa&section=header" width="100%" />
 
-<div align="center">
-
-### Merhaba, ben Kemalcan 👋
+### Merhaba, ben Kemalcan 👋😎
 ---
-
-</div>
 
 Burada genelde işimi kolaylaştırmak için yazdığım şeyleri paylaşıyorum: sistem ve network altyapısını biraz daha düzenli hale getiren scriptler, tekrar eden işleri kısaltan küçük uygulamalar ve kendi kendime araştırırken tuttuğum notlar.
 
